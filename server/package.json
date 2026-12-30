@@ -12,16 +12,16 @@
   "license": "ISC",
   "description": "",
   "dependencies": {
-    "bcrypt": "^5.1.1",
+    "bcrypt": "^6.0.0",
     "cookie-parser": "^1.4.6",
     "cors": "^2.8.5",
     "dotenv": "^16.4.5",
-    "express": "^4.19.2",
+    "express": "^4.22.3",
     "jsonwebtoken": "^9.0.2",
-    "mongoose": "^8.3.4"
+    "mongoose": "^9.14.1"
   },
   "devDependencies": {
-    "axios": "^1.6.8",
+    "axios": "^1.23.0",
     "nodemon": "^3.1.0"
   }
 }
